@@ -1,1 +1,1 @@
-# grok-tip-calculator
+A single-page tip calculator mini app built for the MLH Global Hack Week: Open Source Week Grok Build challenge. Enter a bill, tip percentage and split count to get the tip, total and per-person amount instantly.
